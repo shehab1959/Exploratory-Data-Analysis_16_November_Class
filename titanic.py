@@ -122,7 +122,7 @@ plt.show()
 
 
 
-
+##
 import seaborn as sns
 import matplotlib.pyplot as plt
 
@@ -131,3 +131,15 @@ plt.title("Age Distribution")
 plt.xlabel("Age")
 plt.ylabel("Count")
 plt.show()
+
+
+
+##
+train_df["AgeGroup"] = pd.cut(
+    train_df["Age"],
+    bins=[0, 13, 30, 50, 100],
+    labels=["Child", "Young", "Adult", "Senior"],
+    right=False  # makes intervals: [0-13), [13-30), etc.
+)
+
+print(train_df[["AgeGroup", "Survived"]].groupby(["AgeGroup"], as_index=False).mean().sort_values(by="Survived", ascending=False))
