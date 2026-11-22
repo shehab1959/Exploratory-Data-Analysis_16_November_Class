@@ -117,3 +117,17 @@ plt.title("Distribution of Passenger Class")
 plt.xlabel("Passenger Class")
 plt.ylabel("Count")
 plt.show()
+
+
+
+
+
+
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+plt.hist(train_df['Age'], bins=10)
+plt.title("Age Distribution")
+plt.xlabel("Age")
+plt.ylabel("Count")
+plt.show()
