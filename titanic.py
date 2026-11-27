@@ -143,3 +143,6 @@ train_df["AgeGroup"] = pd.cut(
 )
 
 print(train_df[["AgeGroup", "Survived"]].groupby(["AgeGroup"], as_index=False).mean().sort_values(by="Survived", ascending=False))
+
+
+#x
